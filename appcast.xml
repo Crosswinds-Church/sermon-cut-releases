@@ -3,17 +3,17 @@
   <channel>
     <title>Sermon Cut</title>
     <item>
-      <title>Sermon Cut 1.3.42</title>
-      <pubDate>Mon, 14 Dec 2026 18:36:14 +0000</pubDate>
-      <sparkle:version>46</sparkle:version>
-      <sparkle:shortVersionString>1.3.42</sparkle:shortVersionString>
+      <title>Sermon Cut 1.3.43</title>
+      <pubDate>Mon, 14 Dec 2026 19:22:52 +0000</pubDate>
+      <sparkle:version>47</sparkle:version>
+      <sparkle:shortVersionString>1.3.43</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Fixed sound cutting out partway through some long recordings.</li><li>Re-uploading an earlier Sunday keeps its own week number.</li></ul>]]></description>
-      <enclosure url="https://github.com/Crosswinds-Church/sermon-cut-releases/releases/download/v1.3.42/Sermon.Cut.1.3.42.dmg" type="application/octet-stream" sparkle:edSignature="5ppaaU/+rbqH9ZGgLxJwLX7UdpiSwFJ4W8NPOP2RDfw/ZsBnh97w6vfHyoOp81b5vDam5MBn3Tv/bXkjHTEKDg==" length="201349910" />
+      <description><![CDATA[<ul><li>Recent shows each sermon under its current title.</li></ul>]]></description>
+      <enclosure url="https://github.com/Crosswinds-Church/sermon-cut-releases/releases/download/v1.3.43/Sermon.Cut.1.3.43.dmg" type="application/octet-stream" sparkle:edSignature="z77x1b1enfRUUbTgMq91T3nRjK5meysg/kXW/f9U/G4oDjHCfsgK/RYUwdp37FhiVny7cA1AxYL6TUHkiypyBw==" length="201350136" />
       <sparkle:deltas>
-        <enclosure url="https://github.com/Crosswinds-Church/sermon-cut-releases/releases/download/v1.3.42/SermonCut-1.3.42-from-1.3.41.delta" sparkle:deltaFrom="45" type="application/octet-stream" sparkle:edSignature="bXsuYzLCvxmSAmYce5/gXceCBLlz0N36Gnb7AKuepZmj/ZA/SJu7SDEynuee/A1brn6EKRzchzgYwxzAa7kWBQ==" length="421370" />
-        <enclosure url="https://github.com/Crosswinds-Church/sermon-cut-releases/releases/download/v1.3.42/SermonCut-1.3.42-from-1.3.40.delta" sparkle:deltaFrom="44" type="application/octet-stream" sparkle:edSignature="KyS6aGRfYg7ThNsOF6BIH5cqQsb8UlDUjyS+p8Kw42BN/Ao2pOYfANgjxNx+C4LPamKwbOvXwSS1d/eDH9xgDw==" length="636902" />
-        <enclosure url="https://github.com/Crosswinds-Church/sermon-cut-releases/releases/download/v1.3.42/SermonCut-1.3.42-from-1.3.39.delta" sparkle:deltaFrom="43" type="application/octet-stream" sparkle:edSignature="oJqdjWr3jA3ga+kH6aEoq++zcJfzPued+DlfDR4MDOSrrJPSkpXysBnk3ssYmXevWkQc829Njfua24eRa89yDA==" length="732210" />
+        <enclosure url="https://github.com/Crosswinds-Church/sermon-cut-releases/releases/download/v1.3.43/SermonCut-1.3.43-from-1.3.42.delta" sparkle:deltaFrom="46" type="application/octet-stream" sparkle:edSignature="k1JIhvjJ0obu3GkMmLvdBGLRCw0dymqDbwOqGAI2CDStgfXQYtP9cN329UMMv2qvPZyR7Wywu6Cv9VOEyiQhBw==" length="254038" />
+        <enclosure url="https://github.com/Crosswinds-Church/sermon-cut-releases/releases/download/v1.3.43/SermonCut-1.3.43-from-1.3.41.delta" sparkle:deltaFrom="45" type="application/octet-stream" sparkle:edSignature="76I7sa6tnHPkm+RQdWaYnxddSkVH94x9cSGAjrk3BbXlbSuVl6O2AqiwWuUVzaiOvFy78w5pGzVsQFd+LgJiDA==" length="498486" />
+        <enclosure url="https://github.com/Crosswinds-Church/sermon-cut-releases/releases/download/v1.3.43/SermonCut-1.3.43-from-1.3.40.delta" sparkle:deltaFrom="44" type="application/octet-stream" sparkle:edSignature="KFvJtLoGRK2v4Sv8I9TYriVtb0BSCl2wy+kM0rCcvU6Oo8TtlucGnb2UTSeB8X29lEu+1j9gdTiKal879K76AA==" length="654154" />
       </sparkle:deltas>
     </item>
   </channel>
